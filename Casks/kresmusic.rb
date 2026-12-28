@@ -1,11 +1,11 @@
 cask "kresmusic" do
-  version "1.0.2"
-  sha256 "76380a253ffd32749bf19becfd888019c683218f859c4ff1ac5592a1f685a461"
+  version "1.3.4"
+  sha256 "1c208f08ac2d9cf15e8da85c1e448841b22db99fc640ee4db65edb6df9ca011b"
 
-  url "https://github.com/PhxpL/KresMusic/releases/download/v#{version}/KresMusic.dmg"
+  url "https://github.com/PhxpL/Kres-Music/releases/download/v#{version}/KresMusic.dmg"
   name "KresMusic"
-  desc "Native macOS YouTube Music player with word-by-word lyrics"
-  homepage "https://github.com/PhxpL/KresMusic"
+  desc "Open-source native macOS player for YouTube Music with synced lyrics"
+  homepage "https://phxpl.github.io/Kres-Music/"
 
   depends_on arch: :arm64
   depends_on macos: ">= :tahoe"
@@ -14,6 +14,6 @@ cask "kresmusic" do
 
   zap trash: [
     "~/Library/Application Support/KresMusic",
-    "~/Library/Preferences/com.kresmusic.app.plist",
+    "~/Library/Preferences/com.kresmusic.player.plist",
   ]
 end
