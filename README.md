@@ -1,6 +1,6 @@
 # PhxpL Homebrew Tap
 
-Official Homebrew tap for [KresMusic](https://github.com/PhxpL/KresMusic) — a native macOS 26+ YouTube Music player with word-by-word lyrics.
+Official Homebrew tap for [KresMusic](https://github.com/PhxpL/Kres-Music) — a native macOS 26+ YouTube Music player with word-by-word lyrics.
 
 ## Install KresMusic
 
